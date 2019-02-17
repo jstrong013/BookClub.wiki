@@ -10,3 +10,4 @@ The group primarily meets up on Friday evenings between the hours of 7 and 9 pm.
 * The Grip of It: A Novel by Jac Jemc - Book discussion and meetup occurred Friday, November 16, 2018, at Modist Brewing Company (Chosen by Brendon)
 * The Penultimate Truth by Philip K. Dick - Meetup occurred Friday, December 14, 2018, at Headflyer Brewing in Northeast (Chosen by James)
 * The Pleasure of My Company by Steve Martin - Friday, January 11, 2019, at Headflyer Brewing in Northeast (chosen by Leah)
+* Hillbilly Elegy: A Memoir of a Family and Culture in Crisis by J.D. Vance - Friday, February 15, 2019, at Lake Monster Brewing (Chosen by Megan)
